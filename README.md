@@ -15,6 +15,10 @@ stage it copies the status page, not a working thesis project.
 
 Available academic tooling is listed on [Ruipeng LU's profile](https://github.com/lzhs1995).
 
+Published projects for thesis writing:
+[thesis-refiner](https://github.com/lzhs1995/thesis-refiner) (evidence tracing and NotebookLM review) and
+[officecli-word-revision](https://github.com/lzhs1995/officecli-word-revision) (Word revision and thesis formatting checks).
+
 ## 繁體中文
 
 本專案規劃建立中國人民大學博士學位論文的 bookdown 範本。
@@ -25,3 +29,6 @@ Available academic tooling is listed on [Ruipeng LU's profile](https://github.co
 
 GitHub 的 **Use this template** 已開啟，供後續開發使用；現階段複製的只有狀態說明，
 不是可用的論文專案。已發布的學術工具請見[個人首頁](https://github.com/lzhs1995)。
+
+已發布的論文寫作專案：[thesis-refiner](https://github.com/lzhs1995/thesis-refiner)（證據追溯與 NotebookLM 審閱）、
+[officecli-word-revision](https://github.com/lzhs1995/officecli-word-revision)（Word 修訂與論文格式檢查）。
